@@ -1,0 +1,5 @@
+# Files above GitHub's 100 MB limit. Keep these assets versioned through Git LFS.
+Assets/CartoonTracksPack1/Track1/Textures/road.psd filter=lfs diff=lfs merge=lfs -text
+Assets/CartoonTracksPack1/Track1/Textures/road_normal.png filter=lfs diff=lfs merge=lfs -text
+Assets/AWSIM/Externals/Ookayama/Models/Forum8/ookayama.Model.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/AWSIM/Externals/Ookayama/Models/Forum8/ookayama.Terrain.fbx filter=lfs diff=lfs merge=lfs -text
